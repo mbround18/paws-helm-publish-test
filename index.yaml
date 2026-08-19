@@ -1,0 +1,29 @@
+apiVersion: v1
+entries:
+  gitops-tools:
+  - apiVersion: v2
+    created: "2026-08-19T16:40:57.02267565Z"
+    description: Shared helper library for GitOps-oriented Helm metadata helpers
+    digest: 75cd379ff936865b08041a9c34e886ab31d949e28d6ad4d49521ede797c9e27c
+    name: gitops-tools
+    type: library
+    urls:
+    - https://github.com/mbround18/paws-helm-publish-test/releases/download/gitops-tools-0.1.1/gitops-tools-0.1.1.tgz
+    version: 0.1.1
+  mongo:
+  - apiVersion: v2
+    appVersion: "8"
+    created: "2026-08-19T16:40:57.629554617Z"
+    dependencies:
+    - name: gitops-tools
+      repository: file://../gitops-tools
+      version: 0.1.1
+    description: MongoDB Helm chart with persistent storage and optional root-credential
+      secret management
+    digest: 75427ba6cbe9ef5033cf4a4d392b96cb5bc988c6452e1ae9589735f8bf98ceb7
+    name: mongo
+    type: application
+    urls:
+    - https://github.com/mbround18/paws-helm-publish-test/releases/download/mongo-0.1.0/mongo-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-08-19T16:40:57.628925249Z"
